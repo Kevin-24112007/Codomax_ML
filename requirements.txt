@@ -1,0 +1,2 @@
+# External dependencies for Codomax ML internship
+# Add packages as required by Weeks 2–4
