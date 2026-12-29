@@ -65,9 +65,9 @@ def calculate_performance(subjects):
 def display_report(student_name, subjects, total, average, grade, result, failed_subjects):
     """Display the student's academic performance report."""
 
-    print("       STUDENT PERFORMANCE REPORT\n")
+    print("\n       STUDENT PERFORMANCE REPORT\n")
 
-    print(f"\nStudent Name : {student_name}\n")
+    print(f"Student Name : {student_name}\n")
 
     for subject in subjects:
         print(f"{subject['subject']:<20} {subject['marks']:>7.2f}")
